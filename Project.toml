@@ -6,9 +6,6 @@ authors = ["nathanrboyer <nathanrobertboyer@gmail.com>"]
 [workspace]
 projects = ["test"]
 
-[sources]
-Div3 = {url = "https://github.com/nathanrboyer/Div3.jl.git"}
-
 [deps]
 ColorSchemes = "35d6a980-a343-548e-a6ea-1d62b119f2f4"
 DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
@@ -20,6 +17,9 @@ OrderedCollections = "bac558e1-5e72-5ebc-8fee-abe8a469f55d"
 SimpleNonlinearSolve = "727e6d20-b764-4bd8-a329-72de5adea6c7"
 Term = "22787eb5-b846-44ae-b979-8e399b8463ab"
 XLSX = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
+
+[sources]
+Div3 = {rev = "main", url = "https://github.com/nathanrboyer/Div3.jl.git"}
 
 [compat]
 ColorSchemes = "3"

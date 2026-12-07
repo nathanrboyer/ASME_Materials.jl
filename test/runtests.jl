@@ -1,7 +1,7 @@
 using Test
 using ASME_Materials
 using ColorSchemes, DataFrames, GLMakie, Interpolations, Latexify, NativeFileDialog,
-        OrderedCollections, PrettyTables, Printf, Term, XLSX
+        OrderedCollections, Printf, Term, XLSX
 
 include("testingfunctions.jl")
 
